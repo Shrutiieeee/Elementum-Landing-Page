@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+@font-face {
+  font-family: 'Gerbil';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/gerbil.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gerbil';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/gerbil.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi:Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Satoshi'), local('Satoshi-Regular');
+}
+
+@font-face {
+  font-family: 'Satoshi:Medium';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Satoshi'), local('Satoshi-Medium');
+}
+
+@font-face {
+  font-family: 'Satoshi:Bold';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Satoshi'), local('Satoshi-Bold');
+}
+
+@font-face {
+  font-family: 'Friends:Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Inter'), local('Inter-Regular');
+}
